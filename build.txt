@@ -1,0 +1,3 @@
+displayName = Rodion&#39;s Sword
+author = DreamTeam
+version = 0.1
